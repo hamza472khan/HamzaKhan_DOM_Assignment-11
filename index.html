@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App – DOM Assignment #11</title>
+    <link rel="stylesheet" href="styles.css">
+    <script async src="script.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Weather Application</h1>
+
+        <!-- Task Descriptions -->
+        <div class="task-info">
+            <p><strong>Task 1:</strong> Create UI with input field, button, and result container.</p>
+            <p><strong>Task 2:</strong> Fetch real-time weather data using API.</p>
+            <p><strong>Task 3:</strong> Display city name, temperature, description, and humidity.</p>
+            <p><strong>Task 4:</strong> Show loading state while data is being fetched.</p>
+            <p><strong>Task 5:</strong> Handle errors properly if city is not found.</p>
+            <p><strong>Task 6:</strong> Allow search using Enter key.</p>
+            <p><strong>Task 7:</strong> Save last searched city using localStorage.</p>
+
+            <p class="supported">
+                Supported Cities Example:
+                London, Karachi, Lahore, New York, Dubai, Tokyo, Paris
+            </p>
+        </div>
+
+        <!-- Search Section -->
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter City Name">
+            <button id="searchBtn">Search Weather</button>
+        </div>
+
+        <!-- Result Section -->
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
